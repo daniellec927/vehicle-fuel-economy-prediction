@@ -13,3 +13,7 @@ venv/
 # Exported figures
 *.png
 !jupyter_images/*.png
+
+# Datasets (download separately — see README)
+vehicles.csv
+datasets/*.csv
